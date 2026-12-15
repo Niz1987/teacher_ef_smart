@@ -1,6 +1,6 @@
 # Teacher Smart Actas — Diseño
 
-Fecha: 2026-12-15 · Estado: borrador para aprobación
+Fecha: 2026-12-15 · Estado: aprobado
 
 ## 1. Intención
 
@@ -59,8 +59,8 @@ escuelas es lo habitual). Al entrar elige escuela si tiene más de una.
 - Nivel secundario, Provincia de Córdoba.
 - Tipos de mesa (los del SGE provincial): **Examen complementario, Coloquio, Previo regular,
   Previo libre**.
-- Escala de calificación numérica 1 a 10 (enteros). **Nota de aprobación configurable por
-  escuela** — valor por defecto a confirmar con la escuela piloto (ver §11).
+- Escala de calificación numérica 1 a 10 (enteros). **Nota de aprobación 7, configurable por
+  escuela** (ver §11).
 - Datos personales de menores (Ley 25.326): base de datos en región São Paulo
   (`sa-east-1`), acceso solo autenticado, aislamiento por escuela en la base de datos.
 - Uso principal desde celular, con wifi escolar inestable.
@@ -81,7 +81,7 @@ Elegido **A** por el usuario.
 - **Supabase**: Postgres, Auth (email + contraseña), **Row Level Security** por `escuela_id`
   en todas las tablas.
 - **PDF**: generado en el servidor con `pdf-lib` dibujando la grilla del formulario
-  (control exacto de posiciones), tamaño A4/oficio según el formulario (ver §11).
+  (control exacto de posiciones), tamaño A4.
 - **Importación de alumnos**: Excel/CSV con SheetJS.
 - **Borradores locales**: cada cambio de nota se guarda en el dispositivo (IndexedDB) y se
   envía al servidor; si falla, se reintenta y se muestra "Guardado en el teléfono, se
@@ -186,11 +186,10 @@ Borrador ──► Abierta ──► Entregada ──► Cerrada
 
 Antes del cierre los PDF llevan marca de agua "BORRADOR".
 
-## 11. Pendiente de confirmar con la escuela piloto
+## 11. Confirmado con la escuela piloto
 
-- **Nota de aprobación** para previas/coloquios/complementarios (6 o 7). Queda
-  configurable; se carga al dar de alta la escuela.
-- Tamaño de papel en que imprimen (A4 u oficio). Por defecto A4.
+- **Nota de aprobación: 7** (configurable por escuela; valor por defecto 7).
+- **Papel: A4.**
 
 ## 12. Decisiones del constructor (revisables)
 
