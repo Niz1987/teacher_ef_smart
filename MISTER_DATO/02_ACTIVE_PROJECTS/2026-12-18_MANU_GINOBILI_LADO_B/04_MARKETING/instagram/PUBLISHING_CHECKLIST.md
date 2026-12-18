@@ -3,7 +3,7 @@
 - [ ] Reel 9:16; portada revisada en el recorte 4:5 de la grilla
 - [ ] Caption, hashtags (≤ 10) y alt text cargados
 - [ ] Compartir también en Stories con el sticker "¿A quién eligen último?"
-- [ ] **Bloqueante:** confirmar la nota "D" de ESPN (RESEARCH §4.1) o aplicar el plan B del guion
+- [x] Nota "D" de ESPN confirmada en el archivo original (S11)
 - [ ] Locución final ≤ 60 s medida en el archivo de audio real
 - [ ] Hoja oficial de MISTER DATO aplicada en la escena 9
 - [ ] Ningún logo oficial visible (NBA, Spurs, Euroliga, FIBA, ESPN, HOF)

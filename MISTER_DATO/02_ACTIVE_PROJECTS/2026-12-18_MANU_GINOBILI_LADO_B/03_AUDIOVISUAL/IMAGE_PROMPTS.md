@@ -22,16 +22,16 @@ Close-up of a cork board in a locker room with a printed youth team roster (fict
 Medium shot of a door frame with pencil height marks rising, timelapse ghost layers of the boy growing into young MANU_PRO, a 3D measuring tape reading 1.98 m, warm home interior.
 
 ## 05 — Draft 1999
-Wide shot of a generic 1999 draft hall, CRT monitors, a huge board scrolling pick numbers stopping at "57 / 58", silhouetted crowd; then a giant red rubber stamp slamming the letter "D" on a paper report card.
+Wide shot of a generic 1999 draft hall, CRT monitors, a huge board scrolling pick numbers stopping at "57 / 58", silhouetted crowd; then a giant red rubber stamp slamming the letter "D" on a paper report card, next to a newspaper clipping with the misspelled word "GINOBILLI" crossed out in red.
 
 ## 06 — Superación
-(a) European arena, confetti, generic silver trophy lifted by MANU_PRO in a plain white jersey. (b) Silver-and-black arena, MANU_PRO doing a left-handed euro-step layup, slow motion, motion blur crowd. (c) Four 3D rings stacking labeled 2003, 2005, 2007, 2014. (d) A generic golden hall-of-fame plaque with "2022", museum spotlight.
+(b) Silver-and-black arena, MANU_PRO doing a left-handed euro-step layup, slow motion, motion blur crowd. (c) Four 3D rings stacking labeled 2003, 2005, 2007, 2014. (d) A generic golden hall-of-fame plaque with "2022", museum spotlight.
 
 ## 07 — Bicicleta I
-Wide shot of an empty suburban residential street at sunrise, long shadows, MANU_40 wobbling on an adult bicycle without training wheels, arms stiff, slightly embarrassed smile, no neighbors around.
+Wide shot of an empty suburban residential street at sunrise, long shadows, MANU_40 wobbling on an adult bicycle, arms stiff, slightly embarrassed smile, no neighbors around.
 
 ## 08 — Bicicleta II
-Steadicam from behind: MANU_40 riding steadily beside two 8-year-old kids on small bikes, all seen from behind, riding toward the rising sun, lens flare, warm and tender mood.
+Steadicam from behind: MANU_40 riding steadily beside two young kids (about 6 years old) on small bikes, all seen from behind, riding toward the rising sun, lens flare, warm and tender mood.
 
 ## 09 — CTA
 Bold 3D number "57" in gold on the brand background; {{MISTER_DATO_REF}} official mascot pointing at it with a playful wink. (Do NOT invent the mascot design: attach the official reference sheet.)

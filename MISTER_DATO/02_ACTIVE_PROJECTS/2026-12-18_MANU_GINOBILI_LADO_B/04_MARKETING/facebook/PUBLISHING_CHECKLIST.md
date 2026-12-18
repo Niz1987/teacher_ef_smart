@@ -3,7 +3,7 @@
 - [ ] Reel 9:16; título y descripción cargados
 - [ ] Hashtags (≤ 5)
 - [ ] Sin enlaces externos en el primer comentario si se busca alcance
-- [ ] **Bloqueante:** confirmar la nota "D" de ESPN (RESEARCH §4.1) o aplicar el plan B del guion
+- [x] Nota "D" de ESPN confirmada en el archivo original (S11)
 - [ ] Locución final ≤ 60 s medida en el archivo de audio real
 - [ ] Hoja oficial de MISTER DATO aplicada en la escena 9
 - [ ] Ningún logo oficial visible (NBA, Spurs, Euroliga, FIBA, ESPN, HOF)

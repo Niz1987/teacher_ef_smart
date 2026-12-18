@@ -6,10 +6,10 @@
 | 2 | Origen | 5 s | Gimnasio de un club de barrio, Bahía Blanca | MANU_TEEN, papá (de espaldas) | Pin de mapa | [Seguro] |
 | 3 | Corte juvenil | 4 s | Vestuario | MANU_TEEN | Lista de convocados (nombres ficticios) | [Probable] |
 | 4 | Estirón | 5 s | Marco de puerta en casa | MANU_TEEN → MANU_PRO | Regla 3D hasta 1,98 m | [Seguro] altura |
-| 5 | Draft 1999 | 9 s | Salón de draft genérico de 1999 | Público de silueta | Tablero 57/58, sello "D" | 57/58 [Seguro]; D [Probable, bloqueante] |
-| 6 | Superación | 11 s | Arena europea, luego arena plata y negra | MANU_PRO | Trofeo, anillos 2003/05/07/14, placa HOF 2022 | [Seguro] |
-| 7 | Bici I | 7 s | Calle residencial al amanecer | MANU_40 | — | [Probable] |
-| 8 | Bici II, tesis | 9 s | Misma calle, contraluz | MANU_40, 2 niños de espaldas | — | [Probable] |
+| 5 | Draft 1999 | 11 s | Salón de draft genérico de 1999 | Público de silueta | Tablero 57/58, sello "D", "GINOBILLI" tachado | [Seguro] |
+| 6 | Superación | 7 s | Arena plata y negra | MANU_PRO | Anillos 2003/05/07/14, placa HOF 2022 | [Seguro] |
+| 7 | Bici I | 8 s | Calle residencial al amanecer | MANU_40 | — | [Seguro]: palabras de Manu transcritas por La Nación |
+| 8 | Bici II, tesis | 9 s | Misma calle, contraluz | MANU_40, 2 niños pequeños de espaldas | — | [Seguro] |
 | 9 | CTA y loop | 6 s | Fondo gráfico de la marca | MISTER DATO | Un 57 gigante | — |
 
 ## Reglas de producción
